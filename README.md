@@ -10,7 +10,7 @@ This repository holds the manual QA deliverables for the **Mawethu Gym Access** 
 | **Application under test** | Mawethu Gym Access – `http://localhost:5265` |
 | **Test execution date** | 01 December 2026 |
 | **Environment** | Microsoft Edge on Windows desktop, local development server (port 5265) |
-| **Tester** | _[Add your name]_ |
+| **Tester** | Kamva Maqinana |
 | **Result** | 16 test cases executed, 16 passed, 0 failed, 5 defects / observations logged |
 
 ## Repository structure
